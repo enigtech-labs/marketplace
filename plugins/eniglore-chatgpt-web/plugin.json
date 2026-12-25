@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "eniglore-chatgpt-web",
+  "version": "1.1.3",
+  "description": "For chatgpt.com. The notebook policy as a skill, and the skills eniglore-search and eniglore-contribute (role chatgpt), for an EnigLore Server that you registered in ChatGPT yourself as a custom MCP server. Skills only: it connects nothing.",
+  "author": {
+    "name": "Alvin Yang"
+  },
+  "homepage": "https://github.com/enigtech-labs/marketplace",
+  "repository": "https://github.com/enigtech-labs/marketplace",
+  "license": "MIT",
+  "keywords": ["eniglore", "ragbit", "knowledge", "notebook", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/eniglore-notebook/SKILL.md",
+      "interface": {
+        "displayName": "EnigLore Notebook (Web)",
+        "shortDescription": "Search your EnigLore notebook and save notes to it.",
+        "developerName": "Alvin Yang",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"]
+      }
+    }
+  }
+}

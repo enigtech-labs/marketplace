@@ -1,0 +1,27 @@
+{
+  "name": "eniglore-claude",
+  "version": "1.0.2",
+  "description": "Connects Claude Code to EnigLore Server (MCP server eniglore-server), adds /eniglore-claude:search, /eniglore-claude:contribute and /eniglore-claude:folder-sync (mirror a folder into the wiki), and gives every session the notebook policy.",
+  "author": {
+    "name": "Alvin Yang"
+  },
+  "homepage": "https://github.com/enigtech-labs/marketplace",
+  "repository": "https://github.com/enigtech-labs/marketplace",
+  "license": "MIT",
+  "keywords": ["eniglore", "ragbit", "knowledge", "notebook", "mcp"],
+  "userConfig": {
+    "server": {
+      "type": "string",
+      "title": "EnigLore Server (host and path, without https://)",
+      "description": "Host and path of the EnigLore Server MCP endpoint, without the scheme; the plugin always connects over https://. There is no default. Example: eniglore.example.com/mcp",
+      "required": true
+    },
+    "secret": {
+      "type": "string",
+      "title": "EnigLore Server client secret (X-Ragbit-Secret)",
+      "description": "The client secret your EnigLore Server administrator gave you. Stored in Claude Code's credential store and sent only as the X-Ragbit-Secret header; the folder-sync skill reads a private copy (mode 600) that the plugin keeps in its data folder.",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}

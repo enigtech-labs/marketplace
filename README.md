@@ -1,0 +1,79 @@
+# EnigTech AI Marketplace
+
+Plugins that connect AI coding agents to a knowledge notebook you run yourself, and teach them
+to search it before they work and to save useful notes. The marketplace id is `enigtech`.
+
+There are two notebooks. Take the plugins for the one you have.
+
+**EnigLore Server** (formerly RagbitD), a notebook served over MCP:
+
+| Plugin | Client | Guide |
+|---|---|---|
+| `eniglore-claude` | Claude Code | [README](plugins/eniglore-claude/README.md), [MIGRATION](plugins/eniglore-claude/MIGRATION.md) |
+| `eniglore-copilot` | GitHub Copilot CLI | [README](plugins/eniglore-copilot/README.md), [MIGRATION](plugins/eniglore-copilot/MIGRATION.md) |
+| `eniglore-codex` | OpenAI Codex CLI | [README](plugins/eniglore-codex/README.md) |
+| `eniglore-chatgpt-web` | ChatGPT in a browser: skills only | [README](plugins/eniglore-chatgpt-web/README.md) |
+| `eniglore-chatgpt-desktop` | ChatGPT desktop app: sign-in does not work yet | [README](plugins/eniglore-chatgpt-desktop/README.md) |
+
+**DokuWiki** with the plugin [EnigLore for DokuWiki](https://github.com/enigtech-labs/dokuwiki-plugin-eniglore):
+
+| Plugin | Client | Guide |
+|---|---|---|
+| `doku-claude` | Claude Code | [README](plugins/doku-claude/README.md) |
+| `doku-copilot` | GitHub Copilot CLI | [README](plugins/doku-copilot/README.md) |
+| `doku-codex` | OpenAI Codex | [README](plugins/doku-codex/README.md) |
+
+## Install
+
+Each client is offered only its own plugins. For a DokuWiki, replace `eniglore-` with `doku-`.
+
+Claude Code:
+
+```sh
+claude plugin marketplace add enigtech-labs/marketplace
+claude plugin install eniglore-claude@enigtech
+```
+
+GitHub Copilot CLI:
+
+```sh
+copilot plugin marketplace add enigtech-labs/marketplace
+copilot plugin install eniglore-copilot@enigtech
+```
+
+OpenAI Codex:
+
+```sh
+codex plugin marketplace add enigtech-labs/marketplace
+codex plugin add eniglore-codex@enigtech
+```
+
+ChatGPT has no install command; follow the plugin's guide. Then set your server and secret as the
+guide of the plugin says. No plugin has a default server.
+
+The plugins for EnigLore Server can also mirror a folder of Markdown and text files into the
+wiki: `/eniglore-claude:folder-sync` in Claude Code, `eniglore-folder-sync` in Copilot CLI.
+
+## Update and uninstall
+
+```sh
+claude plugin marketplace update enigtech
+claude plugin update eniglore-claude@enigtech
+claude plugin uninstall eniglore-claude@enigtech
+```
+
+The guides have the commands for the other clients.
+
+## Privacy
+
+A plugin connects only to the server you configure. What an agent reads from the notebook goes to
+the provider of its model. Skills and policies tell agents never to write secrets into notes; that
+is an instruction, not a filter.
+
+## Develop
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report security problems as [SECURITY.md](SECURITY.md) says.
+
+## License
+
+MIT, see [LICENSE](LICENSE).

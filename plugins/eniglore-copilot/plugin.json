@@ -1,0 +1,14 @@
+{
+  "name": "eniglore-copilot",
+  "version": "1.0.2",
+  "description": "Connects GitHub Copilot CLI to EnigLore Server, a personal knowledge notebook: the notebook policy at every session start, the skills eniglore-search, eniglore-contribute and eniglore-folder-sync (mirror a folder into the wiki), and a setup command that adds the eniglore-server MCP server to your mcp-config.json.",
+  "author": {
+    "name": "Alvin Yang"
+  },
+  "homepage": "https://github.com/enigtech-labs/marketplace",
+  "repository": "https://github.com/enigtech-labs/marketplace",
+  "license": "MIT",
+  "keywords": ["eniglore", "ragbit", "knowledge", "notebook", "mcp"],
+  "skills": "skills/",
+  "hooks": "hooks/hooks.json"
+}

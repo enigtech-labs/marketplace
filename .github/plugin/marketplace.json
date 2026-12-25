@@ -1,0 +1,23 @@
+{
+  "name": "enigtech",
+  "owner": {
+    "name": "Alvin Yang"
+  },
+  "metadata": {
+    "description": "EnigLore plugins: connect AI coding agents to your knowledge notebook"
+  },
+  "plugins": [
+    {
+      "name": "doku-copilot",
+      "source": "./plugins/doku-copilot",
+      "description": "Connects GitHub Copilot CLI to a DokuWiki with the plugin EnigLore for DokuWiki (MCP server eniglore-dokuwiki): a setup command, the skills doku-search and doku-contribute, and the notebook policy for every session.",
+      "version": "0.1.1"
+    },
+    {
+      "name": "eniglore-copilot",
+      "source": "./plugins/eniglore-copilot",
+      "description": "Connects GitHub Copilot CLI to EnigLore Server, a personal knowledge notebook: the notebook policy at every session start, the skills eniglore-search, eniglore-contribute and eniglore-folder-sync (mirror a folder into the wiki), and a setup command that adds the eniglore-server MCP server to your mcp-config.json.",
+      "version": "1.0.2"
+    }
+  ]
+}

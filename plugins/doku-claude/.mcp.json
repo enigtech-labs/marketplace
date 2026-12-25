@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "eniglore-dokuwiki": {
+      "type": "http",
+      "url": "${user_config.wiki}/lib/plugins/mcp/mcp.php",
+      "headers": {
+        "Authorization": "Bearer ${user_config.token}"
+      }
+    }
+  }
+}

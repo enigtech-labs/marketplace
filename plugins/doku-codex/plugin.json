@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "doku-codex",
+  "version": "0.1.1",
+  "description": "Connects OpenAI Codex to a DokuWiki with the plugin EnigLore for DokuWiki (MCP server eniglore-dokuwiki): a setup command, the skills search and contribute, and the notebook policy for every session.",
+  "author": {
+    "name": "Alvin Yang"
+  },
+  "license": "MIT",
+  "keywords": [
+    "eniglore",
+    "dokuwiki",
+    "notebook",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "hooks": "./hooks/hooks.json"
+    }
+  }
+}
