@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "eniglore-server": {
+      "type": "http",
+      "url": "https://${user_config.server}",
+      "headers": {
+        "X-Ragbit-Secret": "${user_config.secret}"
+      }
+    }
+  }
+}

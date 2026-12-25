@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "eniglore-codex",
+  "version": "1.0.2",
+  "description": "Connects OpenAI Codex CLI to EnigLore Server, a personal knowledge notebook: the notebook policy at every session start, the skills search and contribute, and a setup command that adds the eniglore-server MCP server to your config.toml.",
+  "author": {
+    "name": "Alvin Yang"
+  },
+  "homepage": "https://github.com/enigtech-labs/marketplace",
+  "repository": "https://github.com/enigtech-labs/marketplace",
+  "license": "MIT",
+  "keywords": ["eniglore", "ragbit", "knowledge", "notebook", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "hooks": "./hooks/hooks.json"
+    }
+  }
+}

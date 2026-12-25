@@ -1,0 +1,23 @@
+{
+  "name": "enigtech",
+  "owner": {
+    "name": "Alvin Yang"
+  },
+  "metadata": {
+    "description": "EnigLore plugins: connect AI coding agents to your knowledge notebook"
+  },
+  "plugins": [
+    {
+      "name": "doku-claude",
+      "source": "./plugins/doku-claude",
+      "description": "Connects Claude Code to a DokuWiki with the plugin EnigLore for DokuWiki (MCP server eniglore-dokuwiki), adds /doku-claude:search and /doku-claude:contribute, and gives every session the notebook policy.",
+      "version": "0.1.1"
+    },
+    {
+      "name": "eniglore-claude",
+      "source": "./plugins/eniglore-claude",
+      "description": "Connects Claude Code to EnigLore Server (MCP server eniglore-server), adds /eniglore-claude:search, /eniglore-claude:contribute and /eniglore-claude:folder-sync (mirror a folder into the wiki), and gives every session the notebook policy.",
+      "version": "1.0.2"
+    }
+  ]
+}

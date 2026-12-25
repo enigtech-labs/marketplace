@@ -1,0 +1,32 @@
+{
+  "name": "enigtech",
+  "interface": {
+    "displayName": "EnigTech AI Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "doku-codex",
+      "source": {
+        "source": "local",
+        "path": "./plugins/doku-codex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "eniglore-codex",
+      "source": {
+        "source": "local",
+        "path": "./plugins/eniglore-codex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
