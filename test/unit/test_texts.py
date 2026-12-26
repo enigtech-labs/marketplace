@@ -110,7 +110,7 @@ def test_readme():
                  "claude plugin update eniglore-claude@enigtech",
                  "claude plugin uninstall eniglore-claude@enigtech", "eniglore-copilot",
                  "copilot plugin install eniglore-copilot@enigtech", "codex plugin add eniglore-codex@enigtech",
-                 "eniglore-chatgpt-web", "doku-claude", "MIGRATION.md"):
+                 "eniglore-chatgpt-web", "doku-claude-code", "MIGRATION.md"):
         assert word in text, word
 
 

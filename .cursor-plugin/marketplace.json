@@ -1,0 +1,17 @@
+{
+  "name": "enigtech",
+  "owner": {
+    "name": "Alvin Yang"
+  },
+  "metadata": {
+    "description": "EnigLore plugins: connect AI coding agents to your knowledge notebook"
+  },
+  "plugins": [
+    {
+      "name": "doku-cursor",
+      "source": "./plugins/doku-cursor",
+      "description": "Not yet tested in Cursor. For a DokuWiki with the plugin EnigLore for DokuWiki: the skills doku-search and doku-contribute, and the notebook policy as a rule. You add the MCP server eniglore-dokuwiki to your own mcp.json.",
+      "version": "0.1.0"
+    }
+  ]
+}

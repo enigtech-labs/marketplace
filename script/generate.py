@@ -9,7 +9,8 @@ its own plugins:
     .claude-plugin/marketplace.json    Claude Code
     .github/plugin/marketplace.json    GitHub Copilot CLI
     .agents/plugins/marketplace.json   OpenAI Codex
-ChatGPT plugins are in no list; their README says how to add them.
+    .cursor-plugin/marketplace.json    Cursor
+ChatGPT, Antigravity and Qwen Code read no list; the README of each plugin says how to add it.
 From shared/: the policy, skills and folder-sync client inside the eniglore-*
 plugins. A plugin is installed alone, so each one needs its own copy.
 """
@@ -21,9 +22,10 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 MANIFEST = {"claude": ".claude-plugin/plugin.json", "copilot": "plugin.json",
-            "codex": "plugin.json", "chatgpt": "plugin.json"}
+            "codex": "plugin.json", "chatgpt": "plugin.json", "antigravity": "plugin.json",
+            "qwen": "qwen-extension.json", "cursor": ".cursor-plugin/plugin.json"}
 LISTS = {"claude": ".claude-plugin/marketplace.json", "copilot": ".github/plugin/marketplace.json",
-         "codex": ".agents/plugins/marketplace.json"}
+         "codex": ".agents/plugins/marketplace.json", "cursor": ".cursor-plugin/marketplace.json"}
 SYNC = "shared/folder-sync/eniglore-folder-sync.py"
 SYNC_COPIES = ("plugins/eniglore-claude/skills/folder-sync/scripts/eniglore-folder-sync.py",
                "plugins/eniglore-copilot/skills/eniglore-folder-sync/scripts/eniglore-folder-sync.py")
@@ -52,6 +54,8 @@ def lists_of(root):
                                 "description": manifest["description"], "version": manifest["version"]})
             data = {"name": catalog["name"], "owner": {"name": catalog["owner"]},
                     "metadata": {"description": catalog["description"]}, "plugins": plugins}
+            if platform == "claude":  # Claude Code moves users of an old name; Copilot CLI cannot
+                data["renames"] = catalog["renames"]
         out[rel] = json.dumps(data, indent=2, ensure_ascii=False) + "\n"
     return out
 

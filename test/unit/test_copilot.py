@@ -40,7 +40,8 @@ def test_renamed_folder_and_manifests():
     assert "/eniglore-claude:search" in p["description"]
     m = load(MARKETPLACE / ".claude-plugin" / "marketplace.json")
     assert [(e["name"], e["source"], e["version"]) for e in m["plugins"]] == [
-        ("doku-claude", "./plugins/doku-claude", "0.1.1"),
+        ("doku-claude-code", "./plugins/doku-claude-code", "0.2.0"),
+        ("doku-claude-web", "./plugins/doku-claude-web", "0.1.0"),
         ("eniglore-claude", "./plugins/eniglore-claude", "1.0.2")]
     assert load(PLUGIN / ".mcp.json")["mcpServers"].keys() == {"eniglore-server"}
 
@@ -99,7 +100,7 @@ def test_copilot_catalog_lists_only_copilot():
     assert m["name"] == "enigtech"
     assert m["owner"]["name"] == "Alvin Yang"
     assert [(e["name"], e["source"]) for e in m["plugins"]] == [
-        ("doku-copilot", "./plugins/doku-copilot"),
+        ("doku-copilot-cli", "./plugins/doku-copilot-cli"),
         ("eniglore-copilot", "./plugins/eniglore-copilot")]
     assert m["plugins"][1]["version"] == load(COPILOT / "plugin.json")["version"]
 

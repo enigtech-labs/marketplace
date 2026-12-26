@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "doku-chatgpt",
+  "version": "0.1.0",
+  "description": "Not yet usable: ChatGPT needs a wiki with OAuth sign-in. For chatgpt.com and a DokuWiki with the plugin EnigLore for DokuWiki: the skills doku-search and doku-contribute, and the notebook policy as a skill. Skills only: it connects nothing.",
+  "author": {
+    "name": "Alvin Yang"
+  },
+  "homepage": "https://github.com/enigtech-labs/marketplace",
+  "repository": "https://github.com/enigtech-labs/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "eniglore",
+    "dokuwiki",
+    "notebook",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/doku-notebook/SKILL.md",
+      "interface": {
+        "displayName": "EnigLore for DokuWiki",
+        "shortDescription": "Search your DokuWiki notebook and save notes to it.",
+        "developerName": "Alvin Yang",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ]
+      }
+    }
+  }
+}

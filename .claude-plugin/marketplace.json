@@ -8,10 +8,16 @@
   },
   "plugins": [
     {
-      "name": "doku-claude",
-      "source": "./plugins/doku-claude",
-      "description": "Connects Claude Code to a DokuWiki with the plugin EnigLore for DokuWiki (MCP server eniglore-dokuwiki), adds /doku-claude:search and /doku-claude:contribute, and gives every session the notebook policy.",
-      "version": "0.1.1"
+      "name": "doku-claude-code",
+      "source": "./plugins/doku-claude-code",
+      "description": "Connects Claude Code to a DokuWiki with the plugin EnigLore for DokuWiki (MCP server eniglore-dokuwiki), adds /doku-claude-code:search and /doku-claude-code:contribute, and gives every session the notebook policy.",
+      "version": "0.2.0"
+    },
+    {
+      "name": "doku-claude-web",
+      "source": "./plugins/doku-claude-web",
+      "description": "Not yet tested. For Claude in a browser (claude.ai); in Claude Code use doku-claude-code. For a DokuWiki with the plugin EnigLore for DokuWiki: the skills search and contribute, and the notebook policy as a skill. You add the wiki as a custom connector.",
+      "version": "0.1.0"
     },
     {
       "name": "eniglore-claude",
@@ -19,5 +25,8 @@
       "description": "Connects Claude Code to EnigLore Server (MCP server eniglore-server), adds /eniglore-claude:search, /eniglore-claude:contribute and /eniglore-claude:folder-sync (mirror a folder into the wiki), and gives every session the notebook policy.",
       "version": "1.0.2"
     }
-  ]
+  ],
+  "renames": {
+    "doku-claude": "doku-claude-code"
+  }
 }

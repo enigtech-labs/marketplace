@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""the session hook of doku-claude, without Claude Code. Run: python3 hook_test.py"""
+"""the session hook of doku-claude-code, without Claude Code. Run: python3 hook_test.py"""
 
 import json
 import os
@@ -7,7 +7,7 @@ import subprocess
 import tempfile
 import unittest
 
-HOOK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../plugins/doku-claude/hooks/session-start.sh")
+HOOK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../plugins/doku-claude-code/hooks/session-start.sh")
 POLICY = "## EnigLore for DokuWiki"
 WARNING = "is not valid"
 

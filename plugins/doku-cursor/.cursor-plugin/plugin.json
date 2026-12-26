@@ -1,0 +1,17 @@
+{
+  "name": "doku-cursor",
+  "version": "0.1.0",
+  "description": "Not yet tested in Cursor. For a DokuWiki with the plugin EnigLore for DokuWiki: the skills doku-search and doku-contribute, and the notebook policy as a rule. You add the MCP server eniglore-dokuwiki to your own mcp.json.",
+  "author": {
+    "name": "Alvin Yang"
+  },
+  "homepage": "https://github.com/enigtech-labs/marketplace",
+  "repository": "https://github.com/enigtech-labs/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "eniglore",
+    "dokuwiki",
+    "notebook",
+    "mcp"
+  ]
+}

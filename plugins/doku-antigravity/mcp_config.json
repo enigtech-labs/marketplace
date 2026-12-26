@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "eniglore-dokuwiki": {
+      "url": "${DOKU_WIKI}/lib/plugins/mcp/mcp.php",
+      "headers": {
+        "Authorization": "Bearer ${DOKU_TOKEN}"
+      },
+      "enabledTools": [
+        "plugin_eniglore_search",
+        "plugin_eniglore_get",
+        "plugin_eniglore_contribute"
+      ],
+      "variables": [
+        {
+          "name": "DOKU_WIKI",
+          "title": "Wiki address",
+          "description": "The address of your DokuWiki with https:// and without a slash at the end, for example https://wiki.example.org. There is no default."
+        },
+        {
+          "name": "DOKU_TOKEN",
+          "title": "Wiki token",
+          "description": "The token from the profile page of the agent's own wiki user. Do not use an administrator."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "doku-qwen",
+  "version": "0.1.0",
+  "description": "Connects Qwen Code to a DokuWiki with the plugin EnigLore for DokuWiki (MCP server eniglore-dokuwiki): the skills search and contribute, and the notebook policy for every session.",
+  "contextFileName": "QWEN.md",
+  "mcpServers": {
+    "eniglore-dokuwiki": {
+      "httpUrl": "${DOKU_QWEN_WIKI}/lib/plugins/mcp/mcp.php",
+      "headers": {
+        "Authorization": "Bearer ${DOKU_QWEN_TOKEN}"
+      },
+      "includeTools": [
+        "plugin_eniglore_search",
+        "plugin_eniglore_get",
+        "plugin_eniglore_contribute"
+      ]
+    }
+  }
+}

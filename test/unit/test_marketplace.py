@@ -41,8 +41,8 @@ def test_the_marketplace_is_valid(tree):
 
 
 def test_each_client_gets_only_its_plugins():
-    wanted = {".claude-plugin": ["doku-claude", "eniglore-claude"], ".github/plugin": ["doku-copilot", "eniglore-copilot"],
-              ".agents/plugins": ["doku-codex", "eniglore-codex"]}
+    wanted = {".claude-plugin": ["doku-claude-code", "doku-claude-web", "eniglore-claude"], ".github/plugin": ["doku-copilot-cli", "eniglore-copilot"],
+              ".agents/plugins": ["doku-codex", "eniglore-codex"], ".cursor-plugin": ["doku-cursor"]}
     for folder, names in wanted.items():
         data = json.loads((MARKETPLACE / folder / "marketplace.json").read_text(encoding="utf-8"))
         assert data["name"] == "enigtech"
@@ -95,3 +95,9 @@ def test_mistakes_are_named(tree, change, message):
     change(tree)
     code, text = run(tree, "validate.py", "--base", "base")
     assert code == 1 and message in text, text
+
+
+def test_old_name_of_the_claude_code_plugin():
+    """An installed doku-claude finds its new name; entries of this list are never removed."""
+    data = json.loads((MARKETPLACE / ".claude-plugin/marketplace.json").read_text(encoding="utf-8"))
+    assert data["renames"]["doku-claude"] == "doku-claude-code"

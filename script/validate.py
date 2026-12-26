@@ -35,9 +35,13 @@ def number(version):
 def check_plugins(root, errors):
     """Return id -> manifest path of the plugins that can be read."""
     catalog = generate.load(root / "catalog" / "plugins.json")
-    if set(catalog) != {"name", "displayName", "description", "owner", "plugins"}:
+    if set(catalog) != {"name", "displayName", "description", "owner", "plugins", "renames"}:
         errors.append("catalog/plugins.json: unexpected or missing keys")
     found = {}
+    claude = {entry.get("id") for entry in catalog["plugins"] if entry.get("platform") == "claude"}
+    for old, new in catalog.get("renames", {}).items():
+        if old in claude or (new not in claude and new not in catalog["renames"]):
+            errors.append(f"catalog/plugins.json: bad rename {old} -> {new}")
     for entry in catalog["plugins"]:
         if set(entry) != {"id", "platform"} or entry["platform"] not in generate.MANIFEST:
             errors.append(f"catalog/plugins.json: bad entry {entry}")

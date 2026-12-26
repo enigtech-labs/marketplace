@@ -19,13 +19,19 @@ There are two notebooks. Take the plugins for the one you have.
 
 | Plugin | Client | Guide |
 |---|---|---|
-| `doku-claude` | Claude Code | [README](plugins/doku-claude/README.md) |
-| `doku-copilot` | GitHub Copilot CLI | [README](plugins/doku-copilot/README.md) |
+| `doku-claude-code` | Claude Code | [README](plugins/doku-claude-code/README.md) |
+| `doku-copilot-cli` | GitHub Copilot CLI | [README](plugins/doku-copilot-cli/README.md) |
 | `doku-codex` | OpenAI Codex | [README](plugins/doku-codex/README.md) |
+| `doku-qwen` | Qwen Code: **partly tested** | [README](plugins/doku-qwen/README.md) |
+| `doku-antigravity` | Google Antigravity: **not yet tested** | [README](plugins/doku-antigravity/README.md) |
+| `doku-cursor` | Cursor: **not yet tested** | [README](plugins/doku-cursor/README.md) |
+| `doku-claude-web` | Claude in a browser: **not yet tested** | [README](plugins/doku-claude-web/README.md) |
+| `doku-chatgpt` | ChatGPT in a browser: **not yet usable**, needs a wiki with OAuth | [README](plugins/doku-chatgpt/README.md) |
 
 ## Install
 
-Each client is offered only its own plugins. For a DokuWiki, replace `eniglore-` with `doku-`.
+Each client is offered only its own plugins. For a DokuWiki, replace `eniglore-` with `doku-`; for
+Claude Code and Copilot CLI, the plugins are `doku-claude-code` and `doku-copilot-cli`.
 
 Claude Code:
 
@@ -48,7 +54,7 @@ codex plugin marketplace add enigtech-labs/marketplace
 codex plugin add eniglore-codex@enigtech
 ```
 
-ChatGPT has no install command; follow the plugin's guide. Then set your server and secret as the
+For Claude in a browser, ChatGPT, Qwen Code, Antigravity and Cursor, follow the plugin's guide. Then set your server and secret as the
 guide of the plugin says. No plugin has a default server.
 
 The plugins for EnigLore Server can also mirror a folder of Markdown and text files into the
