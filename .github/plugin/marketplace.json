@@ -8,10 +8,10 @@
   },
   "plugins": [
     {
-      "name": "doku-copilot",
-      "source": "./plugins/doku-copilot",
+      "name": "doku-copilot-cli",
+      "source": "./plugins/doku-copilot-cli",
       "description": "Connects GitHub Copilot CLI to a DokuWiki with the plugin EnigLore for DokuWiki (MCP server eniglore-dokuwiki): a setup command, the skills doku-search and doku-contribute, and the notebook policy for every session.",
-      "version": "0.1.1"
+      "version": "0.2.0"
     },
     {
       "name": "eniglore-copilot",

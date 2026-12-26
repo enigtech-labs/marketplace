@@ -1,0 +1,17 @@
+{
+  "name": "doku-claude-web",
+  "version": "0.1.0",
+  "description": "Not yet tested. For Claude in a browser (claude.ai); in Claude Code use doku-claude-code. For a DokuWiki with the plugin EnigLore for DokuWiki: the skills search and contribute, and the notebook policy as a skill. You add the wiki as a custom connector.",
+  "author": {
+    "name": "Alvin Yang"
+  },
+  "homepage": "https://github.com/enigtech-labs/marketplace",
+  "repository": "https://github.com/enigtech-labs/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "eniglore",
+    "dokuwiki",
+    "notebook",
+    "mcp"
+  ]
+}

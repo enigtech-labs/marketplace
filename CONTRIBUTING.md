@@ -6,14 +6,15 @@ For a larger change, open an issue first.
 |---|---|
 | `plugins/<id>/` | One complete plugin each |
 | `shared/` | Texts and the folder-sync client that the `eniglore-*` plugins copy |
-| `catalog/plugins.json` | The plugins, and the client each is for |
+| `catalog/plugins.json` | The plugins, the client each is for, and old names of Claude Code plugins (`renames`; never remove an entry) |
 | `script/` | `generate.py` and `validate.py` |
 | `test/` | Tests; no network, no plugin client needed |
 | `doc/` | What each client reads |
 
 Do not edit these by hand; `script/generate.py` writes them:
 
-- `.claude-plugin/marketplace.json`, `.github/plugin/marketplace.json`, `.agents/plugins/marketplace.json`
+- `.claude-plugin/marketplace.json`, `.github/plugin/marketplace.json`, `.agents/plugins/marketplace.json`,
+  `.cursor-plugin/marketplace.json`
 - in the `eniglore-*` plugins: the policy, the search, contribute and notebook skills, and
   `eniglore-folder-sync.py`
 

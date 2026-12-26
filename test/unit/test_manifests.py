@@ -21,8 +21,8 @@ def test_marketplace_manifest():
     m = load(MARKETPLACE / ".claude-plugin" / "marketplace.json")
     assert m["name"] == "enigtech"
     assert m["owner"]["name"] == "Alvin Yang"
-    assert [p["name"] for p in m["plugins"]] == ["doku-claude", "eniglore-claude"]
-    source = m["plugins"][1]["source"]
+    assert [p["name"] for p in m["plugins"]] == ["doku-claude-code", "doku-claude-web", "eniglore-claude"]
+    source = m["plugins"][2]["source"]
     assert isinstance(source, str) and source.startswith("./")
     assert ".." not in source
     target = (MARKETPLACE / source).resolve()
@@ -35,7 +35,7 @@ def test_plugin_manifest():
     m = load(MARKETPLACE / ".claude-plugin" / "marketplace.json")
     assert p["name"] == "eniglore-claude"
     assert SEMVER.match(p["version"])
-    assert p["version"] == m["plugins"][1]["version"]
+    assert p["version"] == m["plugins"][2]["version"]
     server = p["userConfig"]["server"]
     assert server["type"] == "string"
     assert "default" not in server  # owner 2026-12-21: no default server

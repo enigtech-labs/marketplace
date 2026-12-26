@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""doku-copilot and doku-codex, without the clients. Offline."""
+"""doku-copilot-cli and doku-codex, without the clients. Offline."""
 
 import json
 import os
@@ -208,12 +208,12 @@ class Plugin:
                 text = text.replace(old, new)
             return text.replace(repair, "REPAIR").replace(plugin, "PLUGIN").replace(agent, "AGENT")
 
-        claude = {"/doku-claude:search": "SEARCH", "/doku-claude:contribute": "CONTRIBUTE",
+        claude = {"/doku-claude-code:search": "SEARCH", "/doku-claude-code:contribute": "CONTRIBUTE",
                   "name: search": "name: S", "name: contribute": "name: C"}
         for ours, theirs in (("policy/notebook-policy.md",) * 2, (self.SKILLS[0], "skills/search/SKILL.md"),
                              (self.SKILLS[1], "skills/contribute/SKILL.md")):
             self.assertEqual(neutral(text_of(self.PLUGIN, ours), self.PLUGIN, self.AGENT, self.NAMES, self.REPAIR),
-                             neutral(text_of("doku-claude", theirs), "doku-claude", "claude-code", claude,
+                             neutral(text_of("doku-claude-code", theirs), "doku-claude-code", "claude-code", claude,
                                      "may be wrong or no longer valid."), ours)
 
     def test_no_private_names(self):
@@ -227,11 +227,11 @@ class Plugin:
 
     def test_name_and_license(self):
         self.assertEqual(json.loads(text_of(self.PLUGIN, "plugin.json"))["name"], self.PLUGIN)
-        self.assertEqual(text_of(self.PLUGIN, "LICENSE"), text_of("doku-claude", "LICENSE"))
+        self.assertEqual(text_of(self.PLUGIN, "LICENSE"), text_of("doku-claude-code", "LICENSE"))
 
 
 class Copilot(Plugin, unittest.TestCase):
-    PLUGIN, SERVER, AGENT = "doku-copilot", "eniglore-copilot", "copilot-cli"
+    PLUGIN, SERVER, AGENT = "doku-copilot-cli", "eniglore-copilot", "copilot-cli"
     HOME, CONFIG, TOKEN_AT = "COPILOT_HOME", "mcp-config.json", "{home}/mcp-config.json"
     SKILLS = "skills/doku-search/SKILL.md", "skills/doku-contribute/SKILL.md"
     NAMES = {"name: doku-search": "name: S", "name: doku-contribute": "name: C",
