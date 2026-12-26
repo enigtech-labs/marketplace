@@ -60,7 +60,7 @@ def test_an_edited_list_is_found_and_written_again(tree):
     assert run(tree, "generate.py", "--check") == (0, "")
 
 
-@pytest.mark.parametrize("version,ok", [("1.0.2", False), ("1.0.1", False), ("1.0.10", True), ("2.0.0", True)])
+@pytest.mark.parametrize("version,ok", [("1.1.0", False), ("1.0.9", False), ("1.1.10", True), ("2.0.0", True)])
 def test_a_changed_plugin_needs_a_higher_version(tree, version, ok):
     with open(tree / "plugins" / "eniglore-copilot" / "README.md", "a", encoding="utf-8") as handle:
         handle.write("more\n")
@@ -68,7 +68,7 @@ def test_a_changed_plugin_needs_a_higher_version(tree, version, ok):
     run(tree, "generate.py")
     code, text = run(tree, "validate.py", "--base", "base")
     assert (code == 0) == ok, text
-    assert ok or "not higher than 1.0.2" in text
+    assert ok or "not higher than 1.1.0" in text
 
 
 def test_a_new_file_counts_as_a_change(tree):

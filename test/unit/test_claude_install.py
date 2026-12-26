@@ -37,9 +37,9 @@ def test_root_links_to_plugin_migration_guide():
 
 def test_version():
   
-    assert load(PLUGIN / ".claude-plugin" / "plugin.json")["version"] == "1.0.2"
+    assert load(PLUGIN / ".claude-plugin" / "plugin.json")["version"] == "1.1.0"
     entry, = [p for p in load(MARKETPLACE / ".claude-plugin" / "marketplace.json")["plugins"] if p["name"] == PLUGIN.name]
-    assert entry["version"] == "1.0.2"
+    assert entry["version"] == "1.1.0"
 
 
 def test_plugin_readme():
