@@ -36,13 +36,13 @@ def test_renamed_folder_and_manifests():
     assert PLUGIN.name == "eniglore-claude" and PLUGIN.is_dir()
     assert not (MARKETPLACE / "plugins" / "ragbit").exists()
     p = load(PLUGIN / ".claude-plugin" / "plugin.json")
-    assert p["name"] == "eniglore-claude" and p["version"] == "1.0.2"
+    assert p["name"] == "eniglore-claude" and p["version"] == "1.1.0"
     assert "/eniglore-claude:search" in p["description"]
     m = load(MARKETPLACE / ".claude-plugin" / "marketplace.json")
     assert [(e["name"], e["source"], e["version"]) for e in m["plugins"]] == [
         ("doku-claude-code", "./plugins/doku-claude-code", "0.2.0"),
         ("doku-claude-web", "./plugins/doku-claude-web", "0.1.0"),
-        ("eniglore-claude", "./plugins/eniglore-claude", "1.0.2")]
+        ("eniglore-claude", "./plugins/eniglore-claude", "1.1.0")]
     assert load(PLUGIN / ".mcp.json")["mcpServers"].keys() == {"eniglore-server"}
 
 
@@ -85,7 +85,7 @@ def test_policy_placeholders_and_claude_names(run_hook):
 
 def test_copilot_plugin_manifest():
     p = load(COPILOT / "plugin.json")
-    assert p["name"] == "eniglore-copilot" and p["version"] == "1.0.2"
+    assert p["name"] == "eniglore-copilot" and p["version"] == "1.1.0"
     assert p["license"] == "MIT"
     assert p["hooks"] == "hooks/hooks.json"
     assert "$schema" not in p  # legacy format, not Agent Plugins 1.0

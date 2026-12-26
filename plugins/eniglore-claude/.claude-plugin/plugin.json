@@ -1,6 +1,6 @@
 {
   "name": "eniglore-claude",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Connects Claude Code to EnigLore Server (MCP server eniglore-server), adds /eniglore-claude:search, /eniglore-claude:contribute and /eniglore-claude:folder-sync (mirror a folder into the wiki), and gives every session the notebook policy.",
   "author": {
     "name": "Alvin Yang"

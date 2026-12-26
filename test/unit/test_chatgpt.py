@@ -47,7 +47,7 @@ def test_manifest_schema_and_fields():
     manifest = load(CHATGPT / "plugin.json")
     jsonschema.Draft202012Validator(schema("plugin")).validate(manifest)
     assert manifest["name"] == "eniglore-chatgpt-desktop"
-    assert manifest["version"] == "1.1.3"
+    assert manifest["version"] == "1.2.0"
     assert manifest["license"] == "MIT"
     onboarding = manifest["extensions"]["com.openai"]["onboardingSkill"]
     assert onboarding == "./skills/eniglore-notebook/SKILL.md"

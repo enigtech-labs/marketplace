@@ -55,7 +55,7 @@ def test_manifest_schema_and_fields():
     jsonschema.Draft202012Validator(load(SCHEMAS / "plugin.schema.json")).validate(manifest)
     assert manifest["$schema"].startswith("https://agent-plugins.org/schemas/1.0.0/")
     assert manifest["name"] == "eniglore-codex"
-    assert manifest["version"] == "1.0.2"
+    assert manifest["version"] == "1.1.0"
     assert manifest["license"] == "MIT"
     hooks = manifest["extensions"]["com.openai"]["hooks"]
     assert hooks == "./hooks/hooks.json"

@@ -30,7 +30,7 @@ def test_manifests(folder):
     manifest = json.loads((folder / "plugin.json").read_text(encoding="utf-8"))
     jsonschema.Draft202012Validator(json.loads(SCHEMA.read_text(encoding="utf-8"))).validate(manifest)
     assert manifest["name"] == folder.name
-    assert manifest["version"] == "1.1.3"
+    assert manifest["version"] == "1.2.0"
     openai = manifest["extensions"]["com.openai"]
     assert (folder / openai["onboardingSkill"]).is_file()
     surface = {"eniglore-chatgpt-desktop": "desktop app", "eniglore-chatgpt-web": "chatgpt.com"}[folder.name]

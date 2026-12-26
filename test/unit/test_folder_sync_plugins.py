@@ -20,7 +20,7 @@ BUILD = MARKETPLACE / "script" / "generate.py"
 CLAUDE_SKILL = PLUGIN / "skills" / "folder-sync"
 COPILOT_SKILL = COPILOT / "skills" / "eniglore-folder-sync"
 COPIES = [CLAUDE_SKILL / "scripts" / "eniglore-folder-sync.py", COPILOT_SKILL / "scripts" / "eniglore-folder-sync.py"]
-CLAUDE_VERSION, COPILOT_VERSION = "1.0.2", "1.0.2"
+CLAUDE_VERSION, COPILOT_VERSION = "1.1.0", "1.1.0"
 
 
 def build(*args, root=None):
