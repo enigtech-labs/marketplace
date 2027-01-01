@@ -4,7 +4,7 @@
     "name": "Alvin Yang"
   },
   "metadata": {
-    "description": "EnigLore plugins: connect AI coding agents to your knowledge notebook"
+    "description": "Plugins that connect AI agents to your own servers: EnigLore notebooks and People Registry"
   },
   "plugins": [
     {
@@ -24,6 +24,12 @@
       "source": "./plugins/eniglore-claude",
       "description": "Connects Claude Code to EnigLore Server (MCP server eniglore-server), adds /eniglore-claude:search, /eniglore-claude:contribute and /eniglore-claude:folder-sync (mirror a folder into the wiki), and gives every session the notebook policy.",
       "version": "1.1.0"
+    },
+    {
+      "name": "people-registry-claude-code",
+      "source": "./plugins/people-registry-claude-code",
+      "description": "Connects Claude Code to People Registry, a WordPress plugin for church member data (MCP server people-registry), and adds /people-registry-claude-code:families to record how members are related and to keep their families.",
+      "version": "0.1.0"
     }
   ],
   "renames": {

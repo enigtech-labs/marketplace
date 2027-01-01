@@ -1,7 +1,7 @@
 {
   "name": "enigtech",
   "displayName": "EnigTech AI Marketplace",
-  "description": "EnigLore plugins: connect AI coding agents to your knowledge notebook",
+  "description": "Plugins that connect AI agents to your own servers: EnigLore notebooks and People Registry",
   "owner": "Alvin Yang",
   "renames": {"doku-claude": "doku-claude-code"},
   "plugins": [
@@ -17,6 +17,7 @@
     {"id": "eniglore-chatgpt-web", "platform": "chatgpt"},
     {"id": "eniglore-claude", "platform": "claude"},
     {"id": "eniglore-codex", "platform": "codex"},
-    {"id": "eniglore-copilot", "platform": "copilot"}
+    {"id": "eniglore-copilot", "platform": "copilot"},
+    {"id": "people-registry-claude-code", "platform": "claude"}
   ]
 }

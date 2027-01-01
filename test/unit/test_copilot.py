@@ -42,7 +42,8 @@ def test_renamed_folder_and_manifests():
     assert [(e["name"], e["source"], e["version"]) for e in m["plugins"]] == [
         ("doku-claude-code", "./plugins/doku-claude-code", "0.2.0"),
         ("doku-claude-web", "./plugins/doku-claude-web", "0.1.0"),
-        ("eniglore-claude", "./plugins/eniglore-claude", "1.1.0")]
+        ("eniglore-claude", "./plugins/eniglore-claude", "1.1.0"),
+        ("people-registry-claude-code", "./plugins/people-registry-claude-code", "0.1.0")]
     assert load(PLUGIN / ".mcp.json")["mcpServers"].keys() == {"eniglore-server"}
 
 
