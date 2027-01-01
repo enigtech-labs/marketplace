@@ -4,7 +4,7 @@
     "name": "Alvin Yang"
   },
   "metadata": {
-    "description": "EnigLore plugins: connect AI coding agents to your knowledge notebook"
+    "description": "Plugins that connect AI agents to your own servers: EnigLore notebooks and People Registry"
   },
   "plugins": [
     {

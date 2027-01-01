@@ -21,7 +21,8 @@ def test_marketplace_manifest():
     m = load(MARKETPLACE / ".claude-plugin" / "marketplace.json")
     assert m["name"] == "enigtech"
     assert m["owner"]["name"] == "Alvin Yang"
-    assert [p["name"] for p in m["plugins"]] == ["doku-claude-code", "doku-claude-web", "eniglore-claude"]
+    assert [p["name"] for p in m["plugins"]] == ["doku-claude-code", "doku-claude-web", "eniglore-claude",
+                                                "people-registry-claude-code"]
     source = m["plugins"][2]["source"]
     assert isinstance(source, str) and source.startswith("./")
     assert ".." not in source

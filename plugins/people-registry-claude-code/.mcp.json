@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "people-registry": {
+      "type": "http",
+      "url": "${user_config.site}/wp-json/people-registry/v1/mcp"
+    }
+  }
+}

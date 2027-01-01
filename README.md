@@ -1,9 +1,10 @@
 # EnigTech AI Marketplace
 
-Plugins that connect AI coding agents to a knowledge notebook you run yourself, and teach them
-to search it before they work and to save useful notes. The marketplace id is `enigtech`.
+Plugins that connect AI agents to servers you run yourself. The marketplace id is `enigtech`.
 
-There are two notebooks. Take the plugins for the one you have.
+- **Knowledge notebook:** agents search it before they work and save useful notes. There are two
+  notebooks, EnigLore Server and DokuWiki. Take the plugins for the one you have.
+- **People Registry:** agents record how church members are related and keep their families.
 
 **EnigLore Server** (formerly RagbitD), a notebook served over MCP:
 
@@ -28,9 +29,15 @@ There are two notebooks. Take the plugins for the one you have.
 | `doku-claude-web` | Claude in a browser: **not yet tested** | [README](plugins/doku-claude-web/README.md) |
 | `doku-chatgpt` | ChatGPT in a browser: **not yet usable**, needs a wiki with OAuth | [README](plugins/doku-chatgpt/README.md) |
 
+**People Registry**, a WordPress plugin for church member data:
+
+| Plugin | Client | Guide |
+|---|---|---|
+| `people-registry-claude-code` | Claude Code | [README](plugins/people-registry-claude-code/README.md) |
+
 ## Install
 
-Each client is offered only its own plugins. For a DokuWiki, replace `eniglore-` with `doku-`; for
+The examples are for EnigLore Server. Each client is offered only its own plugins. For a DokuWiki, replace `eniglore-` with `doku-`; for
 Claude Code and Copilot CLI, the plugins are `doku-claude-code` and `doku-copilot-cli`.
 
 Claude Code:
@@ -72,8 +79,8 @@ The guides have the commands for the other clients.
 
 ## Privacy
 
-A plugin connects only to the server you configure. What an agent reads from the notebook goes to
-the provider of its model. Skills and policies tell agents never to write secrets into notes; that
+A plugin connects only to the server you configure. What an agent reads there, notes or member
+data, goes to the provider of its model. Skills and policies tell agents never to write secrets into notes; that
 is an instruction, not a filter.
 
 ## Develop

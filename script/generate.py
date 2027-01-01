@@ -12,7 +12,7 @@ its own plugins:
     .cursor-plugin/marketplace.json    Cursor
 ChatGPT, Antigravity and Qwen Code read no list; the README of each plugin says how to add it.
 From shared/: the policy, skills and folder-sync client inside the eniglore-*
-plugins. A plugin is installed alone, so each one needs its own copy.
+plugins, and the skill of the People Registry plugin. A plugin is installed alone, so each one needs its own copy.
 """
 
 import argparse
@@ -114,6 +114,9 @@ def texts_of(root):
             + swap_ending(fill_policy(policy, "chatgpt", "eniglore-search", "eniglore-contribute"),
                           "- If EnigLore Server is unavailable", unavailable)
             + "\n\n" + writes + "\n")
+    # The rules are the same for every client; only the part about the connection differs
+    out["plugins/people-registry-claude-code/skills/families/SKILL.md"] = read(texts, "skills/families.md").replace(
+        "{{CONNECT}}", read(texts, "people-registry-connect-claude-code.md").rstrip("\n"))
     return out
 
 

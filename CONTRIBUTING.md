@@ -5,7 +5,7 @@ For a larger change, open an issue first.
 | Folder | What it is |
 |---|---|
 | `plugins/<id>/` | One complete plugin each |
-| `shared/` | Texts and the folder-sync client that the `eniglore-*` plugins copy |
+| `shared/` | Texts and the folder-sync client that the `eniglore-*` plugins copy, and the skill of the People Registry plugin |
 | `catalog/plugins.json` | The plugins, the client each is for, and old names of Claude Code plugins (`renames`; never remove an entry) |
 | `script/` | `generate.py` and `validate.py` |
 | `test/` | Tests; no network, no plugin client needed |
@@ -17,6 +17,7 @@ Do not edit these by hand; `script/generate.py` writes them:
   `.cursor-plugin/marketplace.json`
 - in the `eniglore-*` plugins: the policy, the search, contribute and notebook skills, and
   `eniglore-folder-sync.py`
+- in `people-registry-claude-code`: the skill `families`
 
 ## Make a change
 

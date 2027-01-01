@@ -41,7 +41,8 @@ def test_the_marketplace_is_valid(tree):
 
 
 def test_each_client_gets_only_its_plugins():
-    wanted = {".claude-plugin": ["doku-claude-code", "doku-claude-web", "eniglore-claude"], ".github/plugin": ["doku-copilot-cli", "eniglore-copilot"],
+    wanted = {".claude-plugin": ["doku-claude-code", "doku-claude-web", "eniglore-claude",
+                                 "people-registry-claude-code"], ".github/plugin": ["doku-copilot-cli", "eniglore-copilot"],
               ".agents/plugins": ["doku-codex", "eniglore-codex"], ".cursor-plugin": ["doku-cursor"]}
     for folder, names in wanted.items():
         data = json.loads((MARKETPLACE / folder / "marketplace.json").read_text(encoding="utf-8"))
